@@ -6,9 +6,9 @@
 bool validerLigne(const Ligne& l, std::string& erreur)
 {
     // TODO : controles dans l'ordre indique ; UNITES_AUTORISEES (types.hpp) liste les unites valides.
-    (void)l;
-    erreur = "A FAIRE";
-    return false;
+    if (l.empty()){
+        erreur = "Designation vide";
+    }
 }
 
 bool sousTotal(const Section& s, Montant& resultat, std::string& erreur)
