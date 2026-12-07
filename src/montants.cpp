@@ -65,21 +65,3 @@ Montant montantTVA(Montant htNet, bool exonere)
     return htNet + taxe;
 }
 
-int main() {
-
-    //montantLigne
-
-    std:: cout << montantLigne(5, 50, 350000) << endl;
-
-    //appliquerTaux
-    std:: cout << appliquerTaux(749700, 1925) << endl;
-    std:: cout << appliquerTaux(1, 5000) << endl;
-    std:: cout << appliquerTaux(1, 4999) << endl;
-
-    //Montant remise
-    std:: cout << montantRemise(749700, 2000) << endl;
-
-    //montant TVA
-    std:: cout << montantTVA(749700, true) << endl;
-    std:: cout << montantTVA(749700, false) << endl;
-}

@@ -184,17 +184,3 @@ std::string montantEnLettres(Montant n)
     return resultat + " francs CFA";
 }
 
-int main()
-{
-    std::cout << enLettres(21) << endl;
-    std::cout << enLettres(71) << endl;
-    std::cout << enLettres(80) << endl;
-    std::cout << enLettres(200) << endl;
-    std::cout << enLettres(180) << endl;
-    std::cout << enLettres(200000) << endl;
-
-    std::cout << montantEnLettres(894017) << endl;
-    std::cout << montantEnLettres(1988000) << endl;
-    std::cout << montantEnLettres(2000000) << endl;
-    
-}
